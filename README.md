@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="screenshots/screenshot-home.svg" alt="Ekran główny Dark Client" width="800">
+  <img src="screenshots/screenshot-home.png" alt="Ekran główny Dark Client" width="800">
 </p>
 
 ---
@@ -57,11 +57,11 @@ Kolor akcentu (osiem gotowych albo własny), domyślny RAM i presety JVM (Wydajn
 **Ctrl+K** otwiera wyszukiwarkę akcji, zakładek i instancji — jak w nowoczesnych edytorach kodu.
 
 <p align="center">
-  <img src="screenshots/screenshot-modrinth.svg" alt="Przeglądarka Modrinth w Dark Client" width="800">
+  <img src="screenshots/screenshot-modrinth.png" alt="Przeglądarka Modrinth w Dark Client" width="800">
 </p>
 
 <p align="center">
-  <img src="screenshots/screenshot-instances.svg" alt="Zakładka Instancje" width="800">
+  <img src="screenshots/screenshot-instances.png" alt="Zakładka Instancje" width="800">
 </p>
 
 ---
